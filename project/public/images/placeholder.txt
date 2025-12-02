@@ -1,0 +1,6 @@
+Please add your three photos to this directory:
+1. snow-scene.jpeg (for landing screen background)
+2. joel-melon.jpeg (for Joel's character card)
+3. rob-flowers.jpeg (for Rob's character card)
+
+The app is ready to use these images once you add them!
